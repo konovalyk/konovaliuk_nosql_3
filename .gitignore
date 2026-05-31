@@ -1,0 +1,4 @@
+data/
+*.dat
+ml-1m.zip
+import/*.csv
